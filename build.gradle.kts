@@ -1,6 +1,6 @@
 
 group = "org.astroport"
-version = "1.0-SNAPSHOT"
+version = "1.0.0"
 
 plugins {
     java
